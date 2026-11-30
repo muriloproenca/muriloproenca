@@ -1,6 +1,6 @@
 # Murilo Benitez Proença
 
-Tenho **19 anos**, sou de **Curitiba (PR)** e curso **Engenharia de Software na PUCPR**. Sou CEO e cofundador da **BENXZ**. Minha trajetória também inclui experiência na **RPC**. [Meu LinkedIn](https://www.linkedin.com/in/murilo-benitez-proen%C3%A7a-9385912a8/)
+Tenho **19 anos**, sou de **Curitiba (PR)** e curso **Engenharia de Software na PUCPR**. Sou CEO e cofundador da **BENXZ**. Minha trajetória também inclui experiência na BRITÂNIA e na **RPC**. [Meu LinkedIn](https://www.linkedin.com/in/murilo-benitez-proen%C3%A7a-9385912a8/)
 
  Gosto de começar pelo trabalho que alguém faz todo dia. Quando uma equipe precisa procurar a última conversa no WhatsApp, conferir uma planilha e lembrar de cabeça quem espera uma proposta, já existe um bom problema de software para resolver.
 
